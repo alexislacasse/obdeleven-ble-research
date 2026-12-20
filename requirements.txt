@@ -1,0 +1,5 @@
+# Emulator + tests
+unicorn==2.1.4
+pytest>=8
+# Talking to a real adapter over Bluetooth LE (optional for the emulator/tests)
+bleak>=0.22

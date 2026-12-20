@@ -1,0 +1,29 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  emulated-firmware:
+    name: client vs emulated gen2 + gen3 firmware
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install "unicorn==2.1.4" "pytest>=8"
+      - name: Client self-test (offline codec and builders)
+        run: python obdeleven_client.py --selftest
+      - name: Client against both emulated firmwares
+        run: python -m pytest -v --durations=10 tests

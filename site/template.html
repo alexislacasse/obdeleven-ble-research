@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="obdeleven-ble-research">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+{{jsonld}}
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">obdeleven-ble-research</a>
+    <nav aria-label="Site">{{nav}}<a href="{{repo_url}}">GitHub</a></nav>
+  </div>
+</header>
+<main id="content" class="wrap">
+{{toc}}
+<article>
+{{body}}
+</article>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Independent interoperability research. Not affiliated with, endorsed by or
+    supported by the makers of OBDeleven or any car manufacturer. Product names are
+    trademarks of their respective owners and are used only to describe compatibility.</p>
+    <p>Code and documentation: <a href="{{repo_url}}/blob/main/LICENSE">MIT license</a> ·
+    <a href="{{source_url}}">Source of this page</a> ·
+    <a href="{{repo_url}}/issues">Report an issue</a> · Updated {{updated}}</p>
+  </div>
+</footer>
+</body>
+</html>
